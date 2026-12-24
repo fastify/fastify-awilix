@@ -1,6 +1,6 @@
 {
   "name": "@fastify/awilix",
-  "version": "8.3.2",
+  "version": "9.0.0-rc.0",
   "description": "Dependency injection support for fastify framework",
   "license": "MIT",
   "maintainers": [
