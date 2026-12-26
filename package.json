@@ -36,7 +36,7 @@
     "lint": "eslint",
     "lint:fix": "eslint --fix",
     "test": "npm run test:unit && npm run test:typescript",
-    "test:typescript": "tstyche",
+    "test:typescript": "tstyche --target \">=6.0 <8.0\"",
     "test:unit": "c8 --100 node --test"
   },
   "dependencies": {
@@ -54,7 +54,7 @@
     "eslint": "^9.17.0",
     "fastify": "^6.0.0-alpha.6",
     "neostandard": "^0.13.0",
-    "tstyche": "^7.0.0"
+    "tstyche": "^8.0.0"
   },
   "homepage": "https://github.com/fastify/fastify-awilix",
   "funding": [
